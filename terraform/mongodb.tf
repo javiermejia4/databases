@@ -21,7 +21,7 @@ module "mongodb" {
 
 }
 
-module "ebs_volumes_d2" {
+module "ebs_volumes" {
   source = "./modules/ebs_volumes"
 
   for_each = local.instances
